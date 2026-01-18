@@ -1,9 +1,14 @@
 import React from "react";
-import Headers from"../other/Header.jsx"
-const EmployeeDashboard = () => {
+import Header from "../other/Header.jsx";
+import TaskListNumbers from "../other/TaskListNumbers.jsx";
+import TaskList from "../TaskList/TaskList.jsx";
+
+const EmployeeDashboard = ({ data, changeUser }) => {
   return (
     <div className="p-10 bg-[#1c1c1c] h-screen">
-     <Headers/>
+      <Header changeUser={changeUser} data={data} />
+      <TaskListNumbers data={data} />
+      <TaskList data={data} />
     </div>
   );
 };

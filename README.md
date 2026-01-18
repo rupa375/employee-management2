@@ -1,4 +1,12 @@
 # React + Vite
+# 🚀 Task Management Dashboard (React + Vite)
+
+![Status](https://img.shields.io/badge/status-in%20progress-yellow)
+![Tech](https://img.shields.io/badge/tech-React%20%7C%20Vite-blue)
+
+🚧 **Project Status: In Progress**  
+This project is currently under active development.  
+Features are being added incrementally.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
