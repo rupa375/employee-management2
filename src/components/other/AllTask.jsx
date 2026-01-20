@@ -2,11 +2,9 @@ import React, { useContext } from "react";
 import { AuthContext } from "../../context/AuthProvider";
 
 const AllTask = () => {
-  const authData = useContext(AuthContext);
+  const { userData, setUserData } = useContext(AuthContext);
 
-  if (!authData?.employees?.length) {
-    return <p className="text-white">No employees found</p>;
-  }
+ 
 
   return (
     <div className="bg-[#1c1c1c] p-5 rounded mt-5">
@@ -20,7 +18,7 @@ const AllTask = () => {
       </div>
 
       {/* Employee Rows */}
-      {authData.employees.map((emp) => (
+      {userData.employees.map((emp) => (
         <div
           key={emp.id}
           className="border-2 border-emerald-500 mb-2 py-2 px-4 flex justify-between rounded"
